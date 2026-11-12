@@ -105,13 +105,15 @@
 
   /* ---------- Projects ---------- */
 
+  function ownerOf(project) { return project.owner || OWNER; }
+
   function fetchRepo(project) {
-    var cacheKey = "gh:" + OWNER + "/" + project.repo;
+    var cacheKey = "gh:" + ownerOf(project) + "/" + project.repo;
     try {
       var cached = root.sessionStorage.getItem(cacheKey);
       if (cached) return Promise.resolve(JSON.parse(cached));
     } catch (error) {}
-    return root.fetch("https://api.github.com/repos/" + OWNER + "/" + project.repo, {
+    return root.fetch("https://api.github.com/repos/" + ownerOf(project) + "/" + project.repo, {
       headers: { Accept: "application/vnd.github+json" },
     }).then(function (response) {
       if (!response.ok) throw new Error("HTTP " + response.status);
@@ -124,11 +126,11 @@
 
   function reportUrl(project, data) {
     if (!project.report || !data || !data.has_pages) return "";
-    return "https://" + OWNER + ".github.io/" + project.repo + "/" + project.report;
+    return "https://" + ownerOf(project).toLowerCase() + ".github.io/" + project.repo + "/" + project.report;
   }
 
   function repoUrl(project, data) {
-    return (data && data.html_url) || "https://github.com/" + OWNER + "/" + project.repo;
+    return (data && data.html_url) || "https://github.com/" + ownerOf(project) + "/" + project.repo;
   }
 
   function renderThumb(project) {

@@ -14,6 +14,11 @@ describe("project model", () => {
     expect(project.preview).toEqual({ kind: "chart", src: "assets/img/projects/demo.webp", alt: "Demo chart", fallback: false });
   });
 
+  test("keeps an optional repo owner for collaborations", () => {
+    expect(Model.normalizeProject({ repo: "demo", owner: " someone " }).owner).toBe("someone");
+    expect(Model.normalizeProject({ repo: "demo" }).owner).toBe("");
+  });
+
   test("uses type-specific fallback for incomplete asset metadata", () => {
     const project = Model.normalizeProject({ repo: "demo", preview: { kind: "app", src: "assets/img/projects/demo.webp" } });
     expect(project.preview).toEqual({ kind: "app", src: "", alt: "", fallback: true });

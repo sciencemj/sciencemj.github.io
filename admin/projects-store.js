@@ -16,6 +16,7 @@ export function validateProjects(projects) {
   for (const p of projects) {
     if (!p || typeof p !== "object" || Array.isArray(p)) return "each project must be an object";
     if (typeof p.repo !== "string" || !REPO_RE.test(p.repo)) return "invalid repo name: " + JSON.stringify(p.repo);
+    if (hasOwn(p, "owner") && (typeof p.owner !== "string" || !REPO_RE.test(p.owner))) return "invalid repo owner: " + JSON.stringify(p.owner);
     if (hasOwn(p, "report")) {
       if (typeof p.report !== "string") return "invalid report path";
       const report = p.report.trim();
@@ -47,6 +48,7 @@ export function cleanProjects(projects) {
   return projects.map((p) => {
     if (!p || typeof p !== "object") return p;
     const clean = { repo: p.repo };
+    if (typeof p.owner === "string" && p.owner.trim()) clean.owner = p.owner.trim();
     if (typeof p.report === "string" && p.report.trim()) clean.report = p.report.trim();
     if (hasOwn(p, "featured")) clean.featured = p.featured;
     if (typeof p.highlight === "string" && p.highlight.trim()) clean.highlight = p.highlight.trim();

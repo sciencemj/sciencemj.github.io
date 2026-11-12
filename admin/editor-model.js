@@ -101,6 +101,8 @@
       var highlight = project.highlight.trim();
       var src = typeof project.preview.src === "string" ? project.preview.src.trim() : "";
       var alt = typeof project.preview.alt === "string" ? project.preview.alt.trim() : "";
+      var owner = typeof project.owner === "string" ? project.owner.trim() : "";
+      if (owner) clean.owner = owner;
       if (report) clean.report = report;
       if (highlight) clean.highlight = highlight;
       if (src) clean.preview.src = src;

@@ -44,7 +44,7 @@
     raw = raw && typeof raw === "object" ? raw : {};
     var categories = Array.isArray(raw.categories) ? raw.categories : [];
     categories = categories.filter(function (key, index) { return KEYS.indexOf(key) > -1 && categories.indexOf(key) === index; });
-    return { repo: text(raw.repo), report: text(raw.report), featured: raw.featured === true, highlight: text(raw.highlight), categories: categories, preview: normalizePreview(raw.preview) };
+    return { repo: text(raw.repo), owner: text(raw.owner), report: text(raw.report), featured: raw.featured === true, highlight: text(raw.highlight), categories: categories, preview: normalizePreview(raw.preview) };
   }
   return { CATEGORIES: CATEGORIES, normalizePreview: normalizePreview, normalizeProject: normalizeProject };
 });
