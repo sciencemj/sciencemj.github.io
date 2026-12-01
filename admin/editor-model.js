@@ -18,6 +18,7 @@
       report: typeof project.report === "string" ? project.report : "",
       highlight: typeof project.highlight === "string" ? project.highlight : "",
       featured: project.featured === true,
+      private: project.private === true,
       categories: Array.isArray(project.categories) ? project.categories.slice() : [],
       preview: Object.assign({ kind: "workflow" }, project.preview || {})
     });
@@ -104,6 +105,7 @@
       var owner = typeof project.owner === "string" ? project.owner.trim() : "";
       if (owner) clean.owner = owner;
       if (report) clean.report = report;
+      if (project.private) clean.private = true;
       if (highlight) clean.highlight = highlight;
       if (src) clean.preview.src = src;
       if (alt) clean.preview.alt = alt;

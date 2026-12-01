@@ -38,6 +38,12 @@ describe("admin editor model", () => {
     expect(Model.buildPayload(moved)[0].report).toBe("report.html");
   });
 
+  test("carries the private flag into the payload only when set", () => {
+    const payload = Model.buildPayload([{ ...projects[3], private: true }, projects[0]]);
+    expect(payload[0].private).toBe(true);
+    expect("private" in payload[1]).toBe(false);
+  });
+
   test("computes centered 16:10 crop rectangles", () => {
     expect(Model.cropRect(1600, 900)).toEqual({ sx: 80, sy: 0, sw: 1440, sh: 900 });
     expect(Model.cropRect(800, 1200)).toEqual({ sx: 0, sy: 350, sw: 800, sh: 500 });

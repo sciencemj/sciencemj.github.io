@@ -124,8 +124,10 @@
     });
   }
 
+  /* A private repo has no public API data, so its report link is taken on trust
+     (the flag means "the report is on Pages but the code is not public"). */
   function reportUrl(project, data) {
-    if (!project.report || !data || !data.has_pages) return "";
+    if (!project.report || (!project.private && (!data || !data.has_pages))) return "";
     return "https://" + ownerOf(project).toLowerCase() + ".github.io/" + project.repo + "/" + project.report;
   }
 
@@ -157,8 +159,10 @@
 
     var links = "";
     if (report) links += '<a href="' + esc(report) + '">' + esc(label("row.report", "Report")) + "</a>";
-    links += '<a href="' + esc(code) + '" target="_blank" rel="noopener">' +
-      esc(label("row.code", "Code")) + "</a>";
+    if (!project.private) {
+      links += '<a href="' + esc(code) + '" target="_blank" rel="noopener">' +
+        esc(label("row.code", "Code")) + "</a>";
+    }
 
     return '<li class="row row--proj">' +
       '<a class="proj-thumb-link" href="' + esc(report || code) + '"' + (report ? "" : ' target="_blank" rel="noopener"') +
@@ -191,6 +195,7 @@
 
     paint([]);
     Promise.all(projects.map(function (project) {
+      if (project.private) return null;
       return fetchRepo(project).then(function (data) { return data; }, function () { return null; });
     })).then(function (results) {
       paint(results);

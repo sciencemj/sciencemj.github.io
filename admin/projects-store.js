@@ -23,6 +23,7 @@ export function validateProjects(projects) {
       if (report && (report.startsWith("/") || report.split("/").includes(".."))) return "invalid report path";
     }
     if (hasOwn(p, "featured") && typeof p.featured !== "boolean") return "invalid featured flag";
+    if (hasOwn(p, "private") && typeof p.private !== "boolean") return "invalid private flag";
     if (p.featured === true && ++featuredCount > 3) return "only three projects can be featured";
     if (hasOwn(p, "highlight") && typeof p.highlight !== "string") return "invalid project highlight";
     if (!hasOwn(p, "categories") || !Array.isArray(p.categories)) return hasOwn(p, "categories") ? "invalid project category" : "at least one project category is required";
@@ -50,6 +51,7 @@ export function cleanProjects(projects) {
     const clean = { repo: p.repo };
     if (typeof p.owner === "string" && p.owner.trim()) clean.owner = p.owner.trim();
     if (typeof p.report === "string" && p.report.trim()) clean.report = p.report.trim();
+    if (p.private === true) clean.private = true;
     if (hasOwn(p, "featured")) clean.featured = p.featured;
     if (typeof p.highlight === "string" && p.highlight.trim()) clean.highlight = p.highlight.trim();
     if (Array.isArray(p.categories)) clean.categories = [...p.categories];

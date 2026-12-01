@@ -19,6 +19,12 @@ describe("project model", () => {
     expect(Model.normalizeProject({ repo: "demo" }).owner).toBe("");
   });
 
+  test("keeps the private flag only when it is exactly true", () => {
+    expect(Model.normalizeProject({ repo: "demo", private: true }).private).toBe(true);
+    expect(Model.normalizeProject({ repo: "demo", private: "yes" }).private).toBe(false);
+    expect(Model.normalizeProject({ repo: "demo" }).private).toBe(false);
+  });
+
   test("uses type-specific fallback for incomplete asset metadata", () => {
     const project = Model.normalizeProject({ repo: "demo", preview: { kind: "app", src: "assets/img/projects/demo.webp" } });
     expect(project.preview).toEqual({ kind: "app", src: "", alt: "", fallback: true });

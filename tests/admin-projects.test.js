@@ -16,6 +16,12 @@ describe("admin project store", () => {
     expect(cleanProjects([{ ...project, report: " report.html " }])).toEqual([project]);
   });
 
+  test("keeps private: true and drops any other private value", () => {
+    expect(cleanProjects([{ ...project, private: true }])).toEqual([{ ...project, private: true }]);
+    expect(cleanProjects([{ ...project, private: false }])).toEqual([project]);
+    expect(validateProjects([{ ...project, private: "yes" }])).toBe("invalid private flag");
+  });
+
   test("rejects unsafe preview paths", () => {
     const invalid = [{ ...project, preview: { kind: "chart", src: "../secret.webp", alt: "Bad" } }];
     expect(validateProjects(invalid)).toBe("preview src must be under assets/img/projects/");
