@@ -28,7 +28,7 @@
       "link.email": "Email",
 
       "title.home": "MJ Park — Data & ML portfolio",
-      "desc.home": "MJ Park — Business × Computer Science student working on analytics, machine learning, and data storytelling.",
+      "desc.home": "MJ Park — Business × Computer Science student working on data analysis, ML, and LLM serving.",
       "title.writing": "Writing — MJ Park",
       "desc.writing": "Posts and talks by MJ Park on analytics, NLP, and forecasting.",
       "title.projects": "Projects — MJ Park",
@@ -38,8 +38,8 @@
 
       "profile.name": "MJ Park",
       "profile.role": "Business × Computer Science · Korea University",
-      "profile.bio1": "I work on the seam between analytics and decisions — cleaning messy data, finding the question underneath it, and shipping something a non-analyst can act on. Most of my work lands as a written report rather than a model file.",
-      "profile.bio2": "Currently focused on NLP over user reviews, demand forecasting, and making analysis reproducible enough that someone else can rerun it.",
+      "profile.bio1": "I study Business and Computer Science at Korea University. I work across everything from data analysis to ML and LLMs.",
+      "profile.bio2": "Currently interested in DevOps, MLOps, and LLMOps — serving, deployment, and operating models reliably.",
       "rail.title": "Elsewhere",
 
       "sec.writing": "Writing",
@@ -77,7 +77,7 @@
       "link.email": "이메일",
 
       "title.home": "박민준 — 데이터 · ML 포트폴리오",
-      "desc.home": "박민준 — 분석, 머신러닝, 데이터 스토리텔링을 다루는 경영학 × 컴퓨터학 전공 학생.",
+      "desc.home": "박민준 — 데이터 분석, 머신러닝, LLM 서빙을 다루는 경영학 × 컴퓨터학 전공 학생.",
       "title.writing": "글 — 박민준",
       "desc.writing": "분석, NLP, 예측을 주제로 박민준이 쓴 글과 발표.",
       "title.projects": "프로젝트 — 박민준",
@@ -87,8 +87,8 @@
 
       "profile.name": "박민준",
       "profile.role": "경영학 × 컴퓨터학 · 고려대학교",
-      "profile.bio1": "분석과 의사결정이 맞닿는 지점에서 일합니다. 지저분한 데이터를 정리하고, 그 아래 깔린 진짜 질문을 찾아, 분석가가 아닌 사람도 바로 움직일 수 있는 형태로 내놓습니다. 결과물은 모델 파일보다 글로 된 리포트인 쪽이 많습니다.",
-      "profile.bio2": "요즘은 사용자 리뷰 NLP, 수요 예측, 그리고 남이 그대로 다시 돌려볼 수 있을 만큼 재현 가능한 분석에 집중하고 있습니다.",
+      "profile.bio1": "고려대학교에서 경영학과 컴퓨터학을 전공하고 있습니다. 데이터 분석에서부터 ML, LLM까지 폭넓게 다룹니다.",
+      "profile.bio2": "요즘은 DevOps, MLOps, LLMOps에 관심을 두고 모델 서빙과 배포, 안정적인 운영을 공부하고 있습니다.",
       "rail.title": "다른 곳에서",
 
       "sec.writing": "글",
