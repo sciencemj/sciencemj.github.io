@@ -28,7 +28,7 @@
       "link.email": "Email",
 
       "title.home": "MJ Park — Data & ML portfolio",
-      "desc.home": "MJ Park — Business × Computer Science student working on data analysis, ML, and LLM serving.",
+      "desc.home": "MJ Park — Business × Computer Science student working on data analysis, ML, and LLM optimization.",
       "title.writing": "Writing — MJ Park",
       "desc.writing": "Posts and talks by MJ Park on analytics, NLP, and forecasting.",
       "title.projects": "Projects — MJ Park",
@@ -39,7 +39,7 @@
       "profile.name": "MJ Park",
       "profile.role": "Business × Computer Science · Korea University",
       "profile.bio1": "I study Business and Computer Science at Korea University. I work across everything from data analysis to ML and LLMs.",
-      "profile.bio2": "Currently interested in DevOps, MLOps, and LLMOps — serving, deployment, and operating models reliably.",
+      "profile.bio2": "Currently interested in LLM optimization — quantization and inference techniques that make models faster and lighter to run.",
       "rail.title": "Elsewhere",
 
       "sec.writing": "Writing",
@@ -77,7 +77,7 @@
       "link.email": "이메일",
 
       "title.home": "박민준 — 데이터 · ML 포트폴리오",
-      "desc.home": "박민준 — 데이터 분석, 머신러닝, LLM 서빙을 다루는 경영학 × 컴퓨터학 전공 학생.",
+      "desc.home": "박민준 — 데이터 분석, 머신러닝, LLM 최적화를 다루는 경영학 × 컴퓨터학 전공 학생.",
       "title.writing": "글 — 박민준",
       "desc.writing": "분석, NLP, 예측을 주제로 박민준이 쓴 글과 발표.",
       "title.projects": "프로젝트 — 박민준",
@@ -88,7 +88,7 @@
       "profile.name": "박민준",
       "profile.role": "경영학 × 컴퓨터학 · 고려대학교",
       "profile.bio1": "고려대학교에서 경영학과 컴퓨터학을 전공하고 있습니다. 데이터 분석에서부터 ML, LLM까지 폭넓게 다룹니다.",
-      "profile.bio2": "요즘은 DevOps, MLOps, LLMOps에 관심을 두고 모델 서빙과 배포, 안정적인 운영을 공부하고 있습니다.",
+      "profile.bio2": "요즘은 LLM 최적화에 관심을 두고, 모델을 더 빠르고 가볍게 돌리는 추론과 양자화 기법을 공부하고 있습니다.",
       "rail.title": "다른 곳에서",
 
       "sec.writing": "글",
