@@ -41,7 +41,8 @@
   function humanize(value) {
     return String(value || "Untitled project")
       .replace(/[-_]+/g, " ")
-      .replace(/\b\w/g, function (letter) { return letter.toUpperCase(); });
+      .replace(/\b\w/g, function (letter) { return letter.toUpperCase(); })
+      .replace(/\bLlm\b/g, "LLM");
   }
 
   function imageSource(project, upload) {

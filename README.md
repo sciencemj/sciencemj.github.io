@@ -15,7 +15,7 @@ built from their markdown:
 
 ```
 bun install
-bun test                  # 22 suites — the renderer, the admin tool, the pages
+bun test                  # 23 suites — the renderer, the admin tool, the pages
 bun tools/build-site.js   # -> dist/
 ```
 
@@ -101,9 +101,9 @@ To list a project, add it to `window.PORTFOLIO_PROJECTS` in
 {"repo":"whisper-transcribe","categories":["ml-nlp"],"preview":{"kind":"terminal"}}
 ```
 
-- `report` is a path under that repo's GitHub Pages site. It is used only when
-  the repo actually has Pages enabled (`has_pages`); otherwise the row links to
-  the repository and is labelled "report soon".
+- `report` is a path under that repo's GitHub Pages site. The row links to it
+  without checking, so set it only once the page is live; without it the row
+  links to the repository.
 - `featured` sorts an entry to the top of the list.
 - `highlight` is the one line of the author's own framing; title, description,
   tags (topics), language and "updated" all come live from the API.

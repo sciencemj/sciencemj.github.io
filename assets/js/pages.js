@@ -15,6 +15,7 @@
 
   function humanize(name) {
     return String(name || "").split(/[-_]/).filter(Boolean).map(function (word) {
+      if (word === "llm") return "LLM";
       return /^[A-Z0-9]+$/.test(word) ? word : word.charAt(0).toUpperCase() + word.slice(1);
     }).join(" ");
   }
@@ -124,10 +125,10 @@
     });
   }
 
-  /* A private repo has no public API data, so its report link is taken on trust
-     (the flag means "the report is on Pages but the code is not public"). */
-  function reportUrl(project, data) {
-    if (!project.report || (!project.private && (!data || !data.has_pages))) return "";
+  /* Taken on trust from projects.data.js: waiting for the API to confirm Pages
+     would drop every report link whenever GitHub is slow or rate-limited. */
+  function reportUrl(project) {
+    if (!project.report) return "";
     return "https://" + ownerOf(project).toLowerCase() + ".github.io/" + project.repo + "/" + project.report;
   }
 
@@ -147,7 +148,7 @@
 
   function renderProject(project, data) {
     var title = humanize(project.repo);
-    var report = reportUrl(project, data);
+    var report = reportUrl(project);
     var code = repoUrl(project, data);
     var description = project.highlight || (data && data.description) || "";
     var meta = [];
