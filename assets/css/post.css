@@ -43,7 +43,7 @@
 }
 .post-body h2 { font-size: var(--text-xl); }
 .post-body h3 { font-size: var(--text-lg); color: var(--ink-2); }
-.post-body a { color: var(--accent); text-underline-offset: 3px; }
+.post-body a { color: var(--accent-700); text-underline-offset: 3px; }
 .post-body ul, .post-body ol { padding-left: 1.3em; }
 .post-body li + li { margin-top: var(--s-2); }
 .post-body strong { font-weight: 600; color: var(--ink); }
