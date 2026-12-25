@@ -57,9 +57,6 @@
       "page.contact.lead": "Email is the fastest way to reach me. I read everything and usually reply within a couple of days.",
 
       "contact.basedin": "Based in",
-      "contact.email.desc": "Best for anything with detail — a dataset, a question, a role.",
-      "contact.github.desc": "Code, notebooks and the reports behind the projects.",
-      "contact.linkedin.desc": "Background and roles, in the shortest form.",
       "contact.city": "Seoul, Korea",
       "contact.tz": "KST (UTC+9). Remote is fine.",
 
@@ -106,9 +103,6 @@
       "page.contact.lead": "이메일이 제일 빠릅니다. 온 메일은 다 읽고 보통 이틀 안에 답합니다.",
 
       "contact.basedin": "거주지",
-      "contact.email.desc": "데이터셋이든 질문이든 채용이든, 내용이 있는 이야기는 여기로.",
-      "contact.github.desc": "코드와 노트북, 프로젝트 뒤에 있는 리포트.",
-      "contact.linkedin.desc": "이력과 역할을 가장 짧게 정리한 곳.",
       "contact.city": "서울, 대한민국",
       "contact.tz": "KST (UTC+9). 원격도 괜찮습니다.",
 
